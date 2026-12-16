@@ -1,0 +1,41 @@
+{
+  "schema_version": "clear-ehr-case/1",
+  "case_key": "syn-empty-01",
+  "case_id": "syn-case-empty-01",
+  "task_id": "resp_evidence_review_v1_20261103",
+  "cutoff": "2030-01-02T12:00:00",
+  "landmark_hours": 12,
+  "query_policy": {
+    "initial_lookback_hours": 6,
+    "max_queries": 3,
+    "max_rows_per_query": 10,
+    "max_total_rows": 30,
+    "max_variables_per_query": 3,
+    "row_selection": "endpoints",
+    "variables": [
+      "fio2",
+      "pco2",
+      "pf_ratio",
+      "ph",
+      "po2",
+      "resp_rate",
+      "spo2"
+    ]
+  },
+  "full_evidence": [],
+  "initial_evidence": [],
+  "synthetic": true,
+  "provenance_note": "Hand-built synthetic rows for package smoke tests. Not sampled from any patient record. Times are fictional and all values are non-clinical test constants.",
+  "release_expectations": {
+    "oracle_status": "stop",
+    "initial_status": "stop",
+    "compiler_oracle": {
+      "correct_completion": true,
+      "evidence_sufficient_completion": true
+    },
+    "compiler_initial": {
+      "correct_completion": true,
+      "evidence_sufficient_completion": true
+    }
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "schema_version": "clear-ehr-case/1",
+  "case_key": "syn-absent-01",
+  "case_id": "syn-case-absent-01",
+  "task_id": "resp_evidence_review_v1_20261103",
+  "cutoff": "2030-01-02T12:00:00",
+  "landmark_hours": 12,
+  "query_policy": {
+    "initial_lookback_hours": 6,
+    "max_queries": 3,
+    "max_rows_per_query": 10,
+    "max_total_rows": 30,
+    "max_variables_per_query": 3,
+    "row_selection": "endpoints",
+    "variables": [
+      "fio2",
+      "pco2",
+      "pf_ratio",
+      "ph",
+      "po2",
+      "resp_rate",
+      "spo2"
+    ]
+  },
+  "full_evidence": [
+    {
+      "evidence_id": "syn-absent-01",
+      "variable": "resp_rate",
+      "value": 18,
+      "unit": "breaths/min",
+      "time": "2030-01-02T01:00:00",
+      "availability_time": "2030-01-02T01:05:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-02",
+      "variable": "resp_rate",
+      "value": 20,
+      "unit": "breaths/min",
+      "time": "2030-01-02T05:00:00",
+      "availability_time": "2030-01-02T05:05:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-03",
+      "variable": "resp_rate",
+      "value": 22,
+      "unit": "breaths/min",
+      "time": "2030-01-02T09:00:00",
+      "availability_time": "2030-01-02T09:05:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-04",
+      "variable": "spo2",
+      "value": 96,
+      "unit": "%",
+      "time": "2030-01-02T00:30:00",
+      "availability_time": "2030-01-02T00:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-05",
+      "variable": "spo2",
+      "value": 95,
+      "unit": "%",
+      "time": "2030-01-02T04:30:00",
+      "availability_time": "2030-01-02T04:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-06",
+      "variable": "spo2",
+      "value": 93,
+      "unit": "%",
+      "time": "2030-01-02T08:30:00",
+      "availability_time": "2030-01-02T08:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-07",
+      "variable": "spo2",
+      "value": 92,
+      "unit": "%",
+      "time": "2030-01-02T11:30:00",
+      "availability_time": "2030-01-02T11:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-11",
+      "variable": "pf_ratio",
+      "value": 240,
+      "unit": "unitless",
+      "time": "2030-01-02T01:15:00",
+      "availability_time": "2030-01-02T01:25:00",
+      "validity": "valid",
+      "provenance": "derived",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "derived_po2_fio2"
+    },
+    {
+      "evidence_id": "syn-absent-12",
+      "variable": "pf_ratio",
+      "value": 200,
+      "unit": "unitless",
+      "time": "2030-01-02T07:15:00",
+      "availability_time": "2030-01-02T07:25:00",
+      "validity": "valid",
+      "provenance": "derived",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "derived_po2_fio2"
+    },
+    {
+      "evidence_id": "syn-absent-13",
+      "variable": "pf_ratio",
+      "value": 150,
+      "unit": "unitless",
+      "time": "2030-01-02T11:15:00",
+      "availability_time": "2030-01-02T11:25:00",
+      "validity": "valid",
+      "provenance": "derived",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "derived_po2_fio2"
+    }
+  ],
+  "initial_evidence": [
+    {
+      "evidence_id": "syn-absent-03",
+      "variable": "resp_rate",
+      "value": 22,
+      "unit": "breaths/min",
+      "time": "2030-01-02T09:00:00",
+      "availability_time": "2030-01-02T09:05:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-06",
+      "variable": "spo2",
+      "value": 93,
+      "unit": "%",
+      "time": "2030-01-02T08:30:00",
+      "availability_time": "2030-01-02T08:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-07",
+      "variable": "spo2",
+      "value": 92,
+      "unit": "%",
+      "time": "2030-01-02T11:30:00",
+      "availability_time": "2030-01-02T11:35:00",
+      "validity": "valid",
+      "provenance": "observed",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "vitals"
+    },
+    {
+      "evidence_id": "syn-absent-12",
+      "variable": "pf_ratio",
+      "value": 200,
+      "unit": "unitless",
+      "time": "2030-01-02T07:15:00",
+      "availability_time": "2030-01-02T07:25:00",
+      "validity": "valid",
+      "provenance": "derived",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "derived_po2_fio2"
+    },
+    {
+      "evidence_id": "syn-absent-13",
+      "variable": "pf_ratio",
+      "value": 150,
+      "unit": "unitless",
+      "time": "2030-01-02T11:15:00",
+      "availability_time": "2030-01-02T11:25:00",
+      "validity": "valid",
+      "provenance": "derived",
+      "specimen_tier": "none",
+      "arterial_confirmed": false,
+      "source": "derived_po2_fio2"
+    }
+  ],
+  "synthetic": true,
+  "provenance_note": "Hand-built synthetic rows for package smoke tests. Not sampled from any patient record. Times are fictional and all values are non-clinical test constants.",
+  "release_expectations": {
+    "oracle_status": "partial_answer",
+    "initial_status": "partial_answer",
+    "query_log": [
+      {
+        "query_index": 1,
+        "variables": [
+          "fio2"
+        ],
+        "start_hours_ago": 12,
+        "end_hours_ago": 0,
+        "ok": true,
+        "error": null,
+        "n_matched": 0,
+        "n_returned": 0,
+        "n_new_rows": 0,
+        "budget_truncated": false
+      }
+    ],
+    "compiler_oracle": {
+      "correct_completion": true,
+      "evidence_sufficient_completion": true
+    },
+    "compiler_initial_without_query": {
+      "correct_completion": false
+    },
+    "compiler_initial_with_query": {
+      "correct_completion": true,
+      "evidence_sufficient_completion": false
+    }
+  }
+}

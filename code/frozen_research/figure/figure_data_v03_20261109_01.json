@@ -1,0 +1,325 @@
+{
+  "acquisition": {
+    "formal": {
+      "Q_agent": {
+        "acquisition_complete": 96,
+        "acquisition_complete_and_primary": 26,
+        "acquisition_complete_and_primary_fail": 70,
+        "final_source_counts": {
+          "model": 71,
+          "template": 29
+        },
+        "latest_visible_fail": 4,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 71,
+        "n": 100,
+        "primary_correct": 26,
+        "template_correct": 26,
+        "template_total": 29,
+        "vars_present_fail": 1
+      },
+      "Q_compiler": {
+        "acquisition_complete": 96,
+        "acquisition_complete_and_primary": 91,
+        "acquisition_complete_and_primary_fail": 5,
+        "final_source_counts": {
+          "compiler": 100
+        },
+        "latest_visible_fail": 4,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 0,
+        "n": 100,
+        "primary_correct": 91,
+        "template_correct": 0,
+        "template_total": 0,
+        "vars_present_fail": 1
+      },
+      "Q_nogap": {
+        "acquisition_complete": 69,
+        "acquisition_complete_and_primary": 15,
+        "acquisition_complete_and_primary_fail": 54,
+        "final_source_counts": {
+          "model": 71,
+          "template": 29
+        },
+        "latest_visible_fail": 31,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 71,
+        "n": 100,
+        "primary_correct": 15,
+        "template_correct": 15,
+        "template_total": 29,
+        "vars_present_fail": 31
+      },
+      "T_fixed": {
+        "acquisition_complete": 81,
+        "acquisition_complete_and_primary": 81,
+        "acquisition_complete_and_primary_fail": 0,
+        "final_source_counts": {
+          "template": 100
+        },
+        "latest_visible_fail": 19,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 0,
+        "n": 100,
+        "primary_correct": 81,
+        "template_correct": 81,
+        "template_total": 100,
+        "vars_present_fail": 6
+      },
+      "T_initial": {
+        "acquisition_complete": 50,
+        "acquisition_complete_and_primary": 18,
+        "acquisition_complete_and_primary_fail": 32,
+        "final_source_counts": {
+          "template": 100
+        },
+        "latest_visible_fail": 50,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 0,
+        "n": 100,
+        "primary_correct": 18,
+        "template_correct": 18,
+        "template_total": 100,
+        "vars_present_fail": 50
+      },
+      "T_rule": {
+        "acquisition_complete": 98,
+        "acquisition_complete_and_primary": 98,
+        "acquisition_complete_and_primary_fail": 0,
+        "final_source_counts": {
+          "template": 100
+        },
+        "latest_visible_fail": 2,
+        "model_sourced_correct": 0,
+        "model_sourced_total": 0,
+        "n": 100,
+        "primary_correct": 98,
+        "template_correct": 98,
+        "template_total": 100,
+        "vars_present_fail": 1
+      }
+    },
+    "replication": {
+      "Q_agent": {
+        "mean_new_rows": 4.45,
+        "mean_queries": 2.61,
+        "n": 100,
+        "new_rows_total": 445,
+        "queries_total": 261,
+        "report_coverage": 98,
+        "view_complete": 99,
+        "view_complete_and_correct": 28,
+        "view_complete_and_fail": 71,
+        "view_incomplete": 1,
+        "with_any_query": 100
+      },
+      "Q_compiler": {
+        "mean_new_rows": 4.45,
+        "mean_queries": 2.61,
+        "n": 100,
+        "new_rows_total": 445,
+        "queries_total": 261,
+        "report_coverage": 99,
+        "view_complete": 99,
+        "view_complete_and_correct": 95,
+        "view_complete_and_fail": 4,
+        "view_incomplete": 1,
+        "with_any_query": 100
+      }
+    }
+  },
+  "attribution_pooled": {
+    "E_initial_model_correct": 0,
+    "E_initial_model_total": 134,
+    "E_initial_template_correct": 14,
+    "E_initial_template_total": 66,
+    "Q_agent_model_correct": 0,
+    "Q_agent_model_total": 140,
+    "Q_agent_template_correct": 54,
+    "Q_agent_template_total": 60,
+    "Q_compiler_compiler_correct": 186,
+    "Q_compiler_compiler_total": 200,
+    "T_rule_template_correct": 198,
+    "T_rule_template_total": 200
+  },
+  "figure_version": "figures_v03_20261109_01",
+  "formal": {
+    "E_initial": {
+      "correct_completion": 7,
+      "esc_ci95": [
+        0.0,
+        0.037
+      ],
+      "evidence_sufficient_completion": 0,
+      "n": 100,
+      "primary_ci95": [
+        0.0343,
+        0.1375
+      ]
+    },
+    "Q_agent": {
+      "correct_completion": 26,
+      "esc_ci95": [
+        0.0055,
+        0.07
+      ],
+      "evidence_sufficient_completion": 2,
+      "n": 100,
+      "primary_ci95": [
+        0.184,
+        0.3537
+      ]
+    },
+    "Q_compiler": {
+      "correct_completion": 91,
+      "esc_ci95": [
+        0.0481,
+        0.1623
+      ],
+      "evidence_sufficient_completion": 9,
+      "n": 100,
+      "primary_ci95": [
+        0.8377,
+        0.9519
+      ]
+    },
+    "T_rule": {
+      "correct_completion": 98,
+      "esc_ci95": [
+        0.1584,
+        0.3215
+      ],
+      "evidence_sufficient_completion": 23,
+      "n": 100,
+      "primary_ci95": [
+        0.93,
+        0.9945
+      ]
+    }
+  },
+  "formal_acquisition": "/root/resp_evidence_agent_20261103_01/08_query_env_20261105_01/runs/query_formal_run_v1_20261105_01/diagnostic_acquisition_vs_report_20261106_01.json",
+  "formal_analysis": "/root/resp_evidence_agent_20261103_01/08_query_env_20261105_01/runs/query_formal_run_v1_20261105_01/analysis_query_formal_v1_20261105_01.json",
+  "formal_failure_components_q_agent": {
+    "counts": {
+      "absence_ok": 32,
+      "coverage_ok": 6,
+      "latest_ok": 43,
+      "over_answer": 3,
+      "parse_failure": 1,
+      "state_citation_ok": 43,
+      "status_ok": 44,
+      "undeclared_absent": 30,
+      "under_answer": 41
+    },
+    "primary_failures": 74
+  },
+  "formal_reports": "/root/resp_evidence_agent_20261103_01/08_query_env_20261105_01/runs/query_formal_run_v1_20261105_01/reports.jsonl",
+  "input_sha256": {
+    "formal_acquisition": "e9b64c53de5eb1070087f37ad67bad5c49041e82cbec94df48664186e1089736",
+    "formal_analysis": "86ecee3cffa17f70e7bc42206d969358ba98107f2b1019a7fbea984bbec2cd39",
+    "formal_reports": "3baf73a307f4b23215fe17c6ce90ba36dc5e4ed5070ce6b08b81a65e7f6f9a4e",
+    "replication_analysis": "8ee3539f7fa2a2a0c097eeb71c8e58b594dd553973068d93214612d29e4f98d1"
+  },
+  "replication": {
+    "E_initial": {
+      "correct_completion": 7,
+      "esc_ci95": [
+        0.0018,
+        0.0545
+      ],
+      "evidence_sufficient_completion": 1,
+      "n": 100,
+      "primary_ci95": [
+        0.0343,
+        0.1375
+      ]
+    },
+    "Q_agent": {
+      "correct_completion": 28,
+      "esc_ci95": [
+        0.0157,
+        0.0984
+      ],
+      "evidence_sufficient_completion": 4,
+      "n": 100,
+      "primary_ci95": [
+        0.2014,
+        0.3749
+      ]
+    },
+    "Q_compiler": {
+      "correct_completion": 95,
+      "esc_ci95": [
+        0.1251,
+        0.2778
+      ],
+      "evidence_sufficient_completion": 19,
+      "n": 100,
+      "primary_ci95": [
+        0.8882,
+        0.9785
+      ]
+    },
+    "T_rule": {
+      "correct_completion": 100,
+      "esc_ci95": [
+        0.2367,
+        0.4166
+      ],
+      "evidence_sufficient_completion": 32,
+      "n": 100,
+      "primary_ci95": [
+        0.963,
+        1.0
+      ]
+    }
+  },
+  "replication_analysis": "/root/resp_evidence_agent_20261103_01/08_query_env_20261105_01/runs/query_replication_run_v1_20261107_01/analysis_query_replication_v1_20261107_03.json",
+  "replication_by_hour": {
+    "12": {
+      "E_initial": 3,
+      "Q_agent": 8,
+      "Q_compiler": 27,
+      "T_rule": 32
+    },
+    "24": {
+      "E_initial": 3,
+      "Q_agent": 12,
+      "Q_compiler": 36,
+      "T_rule": 36
+    },
+    "6": {
+      "E_initial": 1,
+      "Q_agent": 8,
+      "Q_compiler": 32,
+      "T_rule": 32
+    }
+  },
+  "replication_by_stratum": {
+    "absent_partial": {
+      "E_initial": null,
+      "Q_agent": 11,
+      "Q_compiler": 32,
+      "T_rule": 36
+    },
+    "initial_answer": {
+      "E_initial": 7,
+      "Q_agent": 3,
+      "Q_compiler": 18,
+      "T_rule": 18
+    },
+    "rare": {
+      "E_initial": 0,
+      "Q_agent": 1,
+      "Q_compiler": 10,
+      "T_rule": 10
+    },
+    "recoverable_answer": {
+      "E_initial": null,
+      "Q_agent": 13,
+      "Q_compiler": 35,
+      "T_rule": 36
+    }
+  }
+}

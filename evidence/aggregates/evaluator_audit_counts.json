@@ -1,0 +1,640 @@
+{
+  "checks": {
+    "accepted_no_zero_defects": true,
+    "all_passed": true,
+    "denominators_match": true,
+    "gate_enforced_equals_accepted": {
+      "formal_drafts_14b": true,
+      "replication_drafts_14b": true
+    },
+    "gpu_process_note": "PID 33184 was not inspected, signalled, paused, or otherwise touched by this script",
+    "monotone_per_cohort": true,
+    "monotone_per_report": true,
+    "no_fabricated_absent_numeric": true,
+    "no_oracle_stop": true,
+    "no_torch": true,
+    "oracle_status_matches": true,
+    "oracle_status_mismatches": [],
+    "r0_formal_zero": true,
+    "r0_replication_zero": true,
+    "r0_zero_qwen3_accepted": true,
+    "r4b_failures_all_omitted": true,
+    "replay_matches": true,
+    "replay_mismatches": [],
+    "stored_cc_matches": true,
+    "stored_cc_mismatches": []
+  },
+  "cohort_record_counts": {
+    "deepseek_r1_8b_accepted_formal": 2,
+    "formal_accepted_14b": 71,
+    "formal_drafts_14b": 90,
+    "qwen3_32b_accepted_formal": 48,
+    "qwen3_8b_accepted_formal": 75,
+    "replication_accepted_14b": 69,
+    "replication_drafts_14b": 89
+  },
+  "cohorts": [
+    {
+      "arm": "Q_agent",
+      "cases": "query_formal_v1_20261105_02",
+      "gate_abc_clean_n": 71,
+      "id": "formal_accepted_14b",
+      "label": "Formal / Qwen3-14B / gate-accepted model reports",
+      "n": 71,
+      "selection": "accepted",
+      "source": "runs/query_formal_run_v1_20261105_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent",
+      "cases": "query_replication_v1_20261107_01",
+      "gate_abc_clean_n": 69,
+      "id": "replication_accepted_14b",
+      "label": "Replication / Qwen3-14B / gate-accepted model reports",
+      "n": 69,
+      "selection": "accepted",
+      "source": "runs/query_replication_run_v1_20261107_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent",
+      "cases": "query_formal_v1_20261105_02",
+      "gate_abc_clean_n": 71,
+      "id": "formal_drafts_14b",
+      "label": "Formal / Qwen3-14B / parsed drafts before gating",
+      "n": 90,
+      "selection": "drafts",
+      "source": "runs/query_formal_run_v1_20261105_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent",
+      "cases": "query_replication_v1_20261107_01",
+      "gate_abc_clean_n": 69,
+      "id": "replication_drafts_14b",
+      "label": "Replication / Qwen3-14B / parsed drafts before gating",
+      "n": 89,
+      "selection": "drafts",
+      "source": "runs/query_replication_run_v1_20261107_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent_Q8B",
+      "cases": "query_formal_v1_20261105_02",
+      "gate_abc_clean_n": 75,
+      "id": "qwen3_8b_accepted_formal",
+      "label": "Qwen3-8B / formal / gate-accepted model reports",
+      "n": 75,
+      "selection": "accepted",
+      "source": "runs/query_qwen3_8b_crossfamily_full_v1_20261111_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent_32B",
+      "cases": "query_formal_v1_20261105_02",
+      "gate_abc_clean_n": 48,
+      "id": "qwen3_32b_accepted_formal",
+      "label": "Qwen3-32B / formal / gate-accepted model reports",
+      "n": 48,
+      "selection": "accepted",
+      "source": "runs/query_32b_exploratory_run_v2_20261109_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent_DS8B",
+      "cases": "query_formal_v1_20261105_02",
+      "gate_abc_clean_n": 2,
+      "id": "deepseek_r1_8b_accepted_formal",
+      "label": "DeepSeek-R1-Distill-Llama-8B / formal / gate-accepted model reports",
+      "n": 2,
+      "selection": "accepted",
+      "source": "runs/query_deepseek_crossfamily_full_v1_20261111_01/reports.jsonl"
+    },
+    {
+      "arm": "Q_agent",
+      "cases": "formal+replication",
+      "gate_abc_clean_n": 140,
+      "id": "combined_accepted_14b",
+      "label": "Combined Formal+Replication / Qwen3-14B / gate-accepted",
+      "n": 140,
+      "selection": "accepted",
+      "source": "formal+replication accepted"
+    },
+    {
+      "arm": "Q_agent",
+      "cases": "formal+replication",
+      "gate_abc_clean_n": 140,
+      "id": "combined_drafts_14b",
+      "label": "Combined Formal+Replication / Qwen3-14B / parsed drafts",
+      "n": 179,
+      "selection": "drafts",
+      "source": "formal+replication drafts"
+    }
+  ],
+  "input_counts": {},
+  "meta": {
+    "cpu_only": true,
+    "generated_utc": "2026-12-11T09:56:59Z",
+    "mode": "post-hoc diagnostic",
+    "model_calls": 0,
+    "nice_value": 19,
+    "no_torch_import": true,
+    "python": "3.10.20",
+    "read_only_frozen_inputs": true,
+    "script": "/root/resp_evidence_agent_20261103_01/scripts/jbi_posthoc/run_evaluator_relaxation_audit.py",
+    "section8_marker": "## 8. Evaluator Relaxation & Construct-Validity Sensitivity Audit"
+  },
+  "multi_defect": {
+    "combined_accepted_14b": {
+      "defect_combinations": {
+        "absence": 50,
+        "status": 2,
+        "status+absence": 6,
+        "status+temporal": 77,
+        "temporal+absence": 5
+      },
+      "defect_count_stats": {
+        "iqr": 1.0,
+        "median": 2.0,
+        "q1": 1.0,
+        "q3": 2.0
+      },
+      "distribution": {
+        "0": 0,
+        "1": 52,
+        "2": 88,
+        "3": 0,
+        "4": 0
+      },
+      "distribution_1_to_4": {
+        "1": 52,
+        "2": 88,
+        "3": 0,
+        "4": 0
+      },
+      "label": "Combined accepted Qwen3-14B",
+      "marginals": {
+        "absence": 61,
+        "citation": 0,
+        "status": 85,
+        "temporal": 82
+      },
+      "mean_defects": 1.6285714285714286,
+      "n": 140,
+      "pairwise_cooccurrence": {
+        "citation+absence": 0,
+        "status+absence": 6,
+        "status+citation": 0,
+        "status+temporal": 77,
+        "temporal+absence": 5,
+        "temporal+citation": 0
+      },
+      "strata": {
+        "all_required_present": {
+          "absence_r2_ok": 79,
+          "citation_r1_all": 2,
+          "defect_combinations": {
+            "status": 2,
+            "status+temporal": 77
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 2.0,
+            "q1": 2.0,
+            "q3": 2.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 2,
+            "2": 77,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 2,
+          "marginals": {
+            "absence": 0,
+            "citation": 0,
+            "status": 79,
+            "temporal": 77
+          },
+          "n": 79,
+          "present_value_floor_all": 3,
+          "status_ok": 0
+        },
+        "any_required_absent": {
+          "absence_r2_ok": 0,
+          "citation_r1_all": 56,
+          "defect_combinations": {
+            "absence": 50,
+            "status+absence": 6,
+            "temporal+absence": 5
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 50,
+            "2": 11,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 56,
+          "marginals": {
+            "absence": 61,
+            "citation": 0,
+            "status": 6,
+            "temporal": 5
+          },
+          "n": 61,
+          "present_value_floor_all": 57,
+          "status_ok": 55
+        }
+      }
+    },
+    "defect_definitions": {
+      "absence": "any strict undeclared or unjustified absent variable, any false missing declaration for a present variable, or any fabricated numeric state for an absent variable",
+      "citation": "for a present variable whose latest value/time passes R1, state.evidence_ids contain no visible V_A row with the same variable and an R1-matching value+time; variables already counted as temporal are not double-counted",
+      "status": "verification_status != oracle status",
+      "temporal": "any oracle-present required variable omitted from state or failing the R1 latest value+time check"
+    },
+    "exploratory_accepted_formal": {
+      "defect_combinations": {
+        "absence": 27,
+        "status": 3,
+        "status+absence": 3,
+        "status+temporal": 73,
+        "status+temporal+absence": 1,
+        "status+temporal+citation": 2,
+        "temporal": 2,
+        "temporal+absence": 14
+      },
+      "defect_count_stats": {
+        "iqr": 1.0,
+        "median": 2.0,
+        "q1": 1.0,
+        "q3": 2.0
+      },
+      "distribution": {
+        "0": 0,
+        "1": 32,
+        "2": 90,
+        "3": 3,
+        "4": 0
+      },
+      "distribution_1_to_4": {
+        "1": 32,
+        "2": 90,
+        "3": 3,
+        "4": 0
+      },
+      "label": "Exploratory accepted (8B/32B/DS)",
+      "marginals": {
+        "absence": 45,
+        "citation": 2,
+        "status": 82,
+        "temporal": 92
+      },
+      "mean_defects": 1.768,
+      "n": 125,
+      "pairwise_cooccurrence": {
+        "citation+absence": 0,
+        "status+absence": 4,
+        "status+citation": 2,
+        "status+temporal": 76,
+        "temporal+absence": 15,
+        "temporal+citation": 2
+      },
+      "strata": {
+        "all_required_present": {
+          "absence_r2_ok": 80,
+          "citation_r1_all": 3,
+          "defect_combinations": {
+            "status": 3,
+            "status+temporal": 73,
+            "status+temporal+citation": 2,
+            "temporal": 2
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 2.0,
+            "q1": 2.0,
+            "q3": 2.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 5,
+            "2": 73,
+            "3": 2,
+            "4": 0
+          },
+          "latest_r1_all": 3,
+          "marginals": {
+            "absence": 0,
+            "citation": 2,
+            "status": 78,
+            "temporal": 77
+          },
+          "n": 80,
+          "present_value_floor_all": 3,
+          "status_ok": 2
+        },
+        "any_required_absent": {
+          "absence_r2_ok": 0,
+          "citation_r1_all": 32,
+          "defect_combinations": {
+            "absence": 27,
+            "status+absence": 3,
+            "status+temporal+absence": 1,
+            "temporal+absence": 14
+          },
+          "defect_count_stats": {
+            "iqr": 1.0,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 2.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 27,
+            "2": 17,
+            "3": 1,
+            "4": 0
+          },
+          "latest_r1_all": 30,
+          "marginals": {
+            "absence": 45,
+            "citation": 0,
+            "status": 4,
+            "temporal": 15
+          },
+          "n": 45,
+          "present_value_floor_all": 32,
+          "status_ok": 41
+        }
+      }
+    },
+    "formal_accepted_14b": {
+      "defect_combinations": {
+        "absence": 24,
+        "status": 2,
+        "status+absence": 3,
+        "status+temporal": 39,
+        "temporal+absence": 3
+      },
+      "defect_count_stats": {
+        "iqr": 1.0,
+        "median": 2.0,
+        "q1": 1.0,
+        "q3": 2.0
+      },
+      "distribution": {
+        "0": 0,
+        "1": 26,
+        "2": 45,
+        "3": 0,
+        "4": 0
+      },
+      "distribution_1_to_4": {
+        "1": 26,
+        "2": 45,
+        "3": 0,
+        "4": 0
+      },
+      "label": "Formal accepted Qwen3-14B",
+      "marginals": {
+        "absence": 30,
+        "citation": 0,
+        "status": 44,
+        "temporal": 42
+      },
+      "mean_defects": 1.6338028169014085,
+      "n": 71,
+      "pairwise_cooccurrence": {
+        "citation+absence": 0,
+        "status+absence": 3,
+        "status+citation": 0,
+        "status+temporal": 39,
+        "temporal+absence": 3,
+        "temporal+citation": 0
+      },
+      "strata": {
+        "all_required_present": {
+          "absence_r2_ok": 41,
+          "citation_r1_all": 2,
+          "defect_combinations": {
+            "status": 2,
+            "status+temporal": 39
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 2.0,
+            "q1": 2.0,
+            "q3": 2.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 2,
+            "2": 39,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 2,
+          "marginals": {
+            "absence": 0,
+            "citation": 0,
+            "status": 41,
+            "temporal": 39
+          },
+          "n": 41,
+          "present_value_floor_all": 3,
+          "status_ok": 0
+        },
+        "any_required_absent": {
+          "absence_r2_ok": 0,
+          "citation_r1_all": 27,
+          "defect_combinations": {
+            "absence": 24,
+            "status+absence": 3,
+            "temporal+absence": 3
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 24,
+            "2": 6,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 27,
+          "marginals": {
+            "absence": 30,
+            "citation": 0,
+            "status": 3,
+            "temporal": 3
+          },
+          "n": 30,
+          "present_value_floor_all": 27,
+          "status_ok": 27
+        }
+      }
+    },
+    "replication_accepted_14b": {
+      "defect_combinations": {
+        "absence": 26,
+        "status+absence": 3,
+        "status+temporal": 38,
+        "temporal+absence": 2
+      },
+      "defect_count_stats": {
+        "iqr": 1.0,
+        "median": 2.0,
+        "q1": 1.0,
+        "q3": 2.0
+      },
+      "distribution": {
+        "0": 0,
+        "1": 26,
+        "2": 43,
+        "3": 0,
+        "4": 0
+      },
+      "distribution_1_to_4": {
+        "1": 26,
+        "2": 43,
+        "3": 0,
+        "4": 0
+      },
+      "label": "Replication accepted Qwen3-14B",
+      "marginals": {
+        "absence": 31,
+        "citation": 0,
+        "status": 41,
+        "temporal": 40
+      },
+      "mean_defects": 1.6231884057971016,
+      "n": 69,
+      "pairwise_cooccurrence": {
+        "citation+absence": 0,
+        "status+absence": 3,
+        "status+citation": 0,
+        "status+temporal": 38,
+        "temporal+absence": 2,
+        "temporal+citation": 0
+      },
+      "strata": {
+        "all_required_present": {
+          "absence_r2_ok": 38,
+          "citation_r1_all": 0,
+          "defect_combinations": {
+            "status+temporal": 38
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 2.0,
+            "q1": 2.0,
+            "q3": 2.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 0,
+            "2": 38,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 0,
+          "marginals": {
+            "absence": 0,
+            "citation": 0,
+            "status": 38,
+            "temporal": 38
+          },
+          "n": 38,
+          "present_value_floor_all": 0,
+          "status_ok": 0
+        },
+        "any_required_absent": {
+          "absence_r2_ok": 0,
+          "citation_r1_all": 29,
+          "defect_combinations": {
+            "absence": 26,
+            "status+absence": 3,
+            "temporal+absence": 2
+          },
+          "defect_count_stats": {
+            "iqr": 0.0,
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "defect_distribution": {
+            "0": 0,
+            "1": 26,
+            "2": 5,
+            "3": 0,
+            "4": 0
+          },
+          "latest_r1_all": 29,
+          "marginals": {
+            "absence": 31,
+            "citation": 0,
+            "status": 3,
+            "temporal": 2
+          },
+          "n": 31,
+          "present_value_floor_all": 30,
+          "status_ok": 28
+        }
+      }
+    }
+  },
+  "parameters": {
+    "absence_declaration_rule": {
+      "channels": [
+        "uncertainties[reason] with variable attribution",
+        "value-less support[trend/reason]",
+        "non-numeric state with absence marker",
+        "absence-typed claims"
+      ],
+      "failure_conditions": [
+        "oracle-absent variable has numeric state",
+        "oracle-present variable is declared missing"
+      ],
+      "licensing": "query-log licensing dropped at R2",
+      "reasons": [
+        "absent",
+        "data_unavailable",
+        "insufficient_evidence",
+        "insufficient_points",
+        "missing",
+        "missing_data",
+        "no_data",
+        "unavailable"
+      ],
+      "sparse_exclusion": "insufficient_points items about repeated points/sparse trends do not count as absence"
+    },
+    "ci_method": "Wilson 95%; exact Clopper-Pearson upper bound when k=0 (1 - 0.025^(1/n))",
+    "gate_policy": "Gates A-C fixed; accepted cohorts asserted clean; pre-gating drafts evaluated without gate enforcement, with gate-enforced sensitivity also stored",
+    "numeric_tolerance": {
+      "absolute": 0.01,
+      "relative": 0.01,
+      "rule": "abs(a-b) <= 0.01 or abs(a-b)/abs(oracle) <= 0.01"
+    },
+    "required_variables": [
+      "resp_rate",
+      "spo2",
+      "fio2",
+      "pf_ratio"
+    ],
+    "tie_rule": "all rows at the maximum oracle timestamp are treated as latest; a citation must support the same tied value as the reported state",
+    "timestamp_tolerance_seconds": 60.0
+  },
+  "report_set_counts": {
+    "accepted_model": 265,
+    "parsed_draft": 179
+  },
+  "source_file": "evaluator_relaxation_audit.json",
+  "source_sha256": "f669c2fcfeb3383813cf17f542280fac1bf94ded5b46bff33a2c8bdb8722f506"
+}

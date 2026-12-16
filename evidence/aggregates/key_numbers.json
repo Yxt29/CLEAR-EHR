@@ -1,0 +1,77 @@
+{
+  "benchmark_release": {
+    "archive_bytes": 83702,
+    "entries": 38,
+    "frozen_parity_comparisons": 76,
+    "tests": 51,
+    "zip_sha256": "5f47b05a6d7ebb7304339353df1030bbdc0974ea78ecccaf59e356afcb619590"
+  },
+  "denominator_reconciliation": {
+    "accepted_265_breakdown": {
+      "deepseek_r1_8b_formal": 2,
+      "formal_14b": 71,
+      "qwen3_32b_formal": 48,
+      "qwen3_8b_formal": 75,
+      "replication_14b": 69,
+      "sum": 265
+    },
+    "accepted_all_arms_including_thinking": 273,
+    "identity": "273 = 265 + 8; 279 = 179 + 100; 148 = 140 + 8",
+    "overlap_accepted_and_parsed_14b_family": 148,
+    "overlap_breakdown": {
+      "formal_14b": 71,
+      "phase4_thinking": 8,
+      "replication_14b": 69,
+      "sum": 148
+    },
+    "parsed_drafts_14b_family": 279,
+    "parsed_drafts_179_breakdown": {
+      "formal_14b": 90,
+      "replication_14b": 89,
+      "sum": 179
+    },
+    "phase4_parsed_drafts": 100,
+    "phase4_thinking_accepted": 8
+  },
+  "generated_from": {
+    "evaluator_audit": "evaluator_relaxation_audit.json",
+    "formal": "analysis_query_formal_v1_20261105_01.json",
+    "phase4": "PHASE4_SCORE_SUMMARY.json",
+    "replication": "analysis_query_replication_v1_20261107_03.json"
+  },
+  "phase4_thinking": {
+    "compiler_cc": 86,
+    "esc": 7,
+    "fallback_applied": 92,
+    "model_correct": 0,
+    "model_reports": 8,
+    "n": 100,
+    "system_cc": 81,
+    "template_correct": 81,
+    "template_reports": 92
+  },
+  "pooled_14b_accepted_model_cc": {
+    "formal": "0/71",
+    "formal_accepted": 71,
+    "formal_correct_model": 0,
+    "pooled": "0/140",
+    "replication": "0/69",
+    "replication_accepted": 69,
+    "replication_correct_model": 0
+  },
+  "pooled_14b_template_correct": {
+    "all_correct_finals_are_template": true,
+    "formal": 26,
+    "formal_template_reports": 29,
+    "replication": 28,
+    "replication_template_reports": 31,
+    "value": 54
+  },
+  "replication_t_fixed_posthoc": {
+    "cc": 74,
+    "esc": 58,
+    "latest_state_view_complete": 74,
+    "same_view_compiler_cc": 32,
+    "source": "posthoc_diagnostics_summary.json"
+  }
+}

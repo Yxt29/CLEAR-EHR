@@ -1,0 +1,259 @@
+{
+  "analysis": "fallback_replay_20261113_01",
+  "arms": {
+    "14B": {
+      "actual_cc": 26,
+      "actual_cc_by_source": {
+        "model": 0,
+        "template": 26
+      },
+      "actual_failures": 74,
+      "always_template_cc": 92,
+      "fallback_n": 29,
+      "fallback_reason_counts": {
+        "gate_b_state_missing_field": 1,
+        "gate_c_number_not_in_ledger": 17,
+        "gate_c_time_not_in_ledger": 1,
+        "hit_output_cap": 10,
+        "none": 71
+      },
+      "hit_cap_n": 10,
+      "mean_empty_queries": 1.27,
+      "mean_invalid_queries": 0.14,
+      "mean_new_rows": 4.7,
+      "mean_queries": 2.57,
+      "mean_required_ge2": 2.58,
+      "mean_required_present": 3.22,
+      "mean_view_n_vars": 4.52,
+      "mean_view_rows": 16.58,
+      "model_source_cc": 0,
+      "model_source_n": 71,
+      "n": 100,
+      "nonfallback_n": 71,
+      "parse_fail_n": 10,
+      "recoverable_failures": 66,
+      "recoverable_fraction_of_failures": 0.8918918918918919,
+      "source_counts": {
+        "model": 71,
+        "template": 29
+      },
+      "template_accuracy_fallback": 0.896551724137931,
+      "template_accuracy_nonfallback": 0.9295774647887324,
+      "template_cc_fallback": 26,
+      "template_cc_nonfallback": 66,
+      "template_source_cc": 26,
+      "template_source_n": 29,
+      "triggered_gate_case_counts": {
+        "B": 11,
+        "C": 18,
+        "D": 10,
+        "none": 71
+      }
+    },
+    "32B": {
+      "actual_cc": 48,
+      "actual_cc_by_source": {
+        "model": 0,
+        "template": 48
+      },
+      "actual_failures": 52,
+      "always_template_cc": 93,
+      "fallback_n": 52,
+      "fallback_reason_counts": {
+        "gate_b_case_id_mismatch": 1,
+        "gate_c_number_not_in_ledger": 36,
+        "gate_c_time_not_in_ledger": 1,
+        "hit_output_cap": 14,
+        "none": 48
+      },
+      "hit_cap_n": 14,
+      "mean_empty_queries": 1.28,
+      "mean_invalid_queries": 0.01,
+      "mean_new_rows": 5.07,
+      "mean_queries": 2.34,
+      "mean_required_ge2": 2.5,
+      "mean_required_present": 3.23,
+      "mean_view_n_vars": 4.34,
+      "mean_view_rows": 16.95,
+      "model_source_cc": 0,
+      "model_source_n": 48,
+      "n": 100,
+      "nonfallback_n": 48,
+      "parse_fail_n": 14,
+      "recoverable_failures": 45,
+      "recoverable_fraction_of_failures": 0.8653846153846154,
+      "source_counts": {
+        "model": 48,
+        "template": 52
+      },
+      "template_accuracy_fallback": 0.9230769230769231,
+      "template_accuracy_nonfallback": 0.9375,
+      "template_cc_fallback": 48,
+      "template_cc_nonfallback": 45,
+      "template_source_cc": 48,
+      "template_source_n": 52,
+      "triggered_gate_case_counts": {
+        "B": 15,
+        "C": 37,
+        "D": 14,
+        "none": 48
+      }
+    },
+    "8B": {
+      "actual_cc": 14,
+      "actual_cc_by_source": {
+        "model": 0,
+        "template": 14
+      },
+      "actual_failures": 86,
+      "always_template_cc": 46,
+      "fallback_n": 25,
+      "fallback_reason_counts": {
+        "gate_b_conflict_values_invalid,gate_d_conflict_invented": 3,
+        "gate_b_partial_without_uncertainty": 1,
+        "gate_b_state_value_invalid": 1,
+        "gate_b_state_value_invalid,gate_c_number_not_in_ledger": 1,
+        "gate_c_number_not_in_ledger": 11,
+        "gate_c_number_not_in_ledger,gate_d_recency_not_justified": 1,
+        "gate_c_structured_value_not_in_ledger": 1,
+        "gate_c_time_not_in_ledger": 1,
+        "hit_output_cap": 5,
+        "none": 75
+      },
+      "hit_cap_n": 5,
+      "mean_empty_queries": 1.16,
+      "mean_invalid_queries": 0.92,
+      "mean_new_rows": 5.05,
+      "mean_queries": 3.0,
+      "mean_required_ge2": 2.44,
+      "mean_required_present": 2.94,
+      "mean_view_n_vars": 4.09,
+      "mean_view_rows": 16.93,
+      "model_source_cc": 0,
+      "model_source_n": 75,
+      "n": 100,
+      "nonfallback_n": 75,
+      "parse_fail_n": 5,
+      "recoverable_failures": 32,
+      "recoverable_fraction_of_failures": 0.37209302325581395,
+      "source_counts": {
+        "model": 75,
+        "template": 25
+      },
+      "template_accuracy_fallback": 0.56,
+      "template_accuracy_nonfallback": 0.4266666666666667,
+      "template_cc_fallback": 14,
+      "template_cc_nonfallback": 32,
+      "template_source_cc": 14,
+      "template_source_n": 25,
+      "triggered_gate_case_counts": {
+        "B": 11,
+        "C": 15,
+        "D": 9,
+        "none": 75
+      }
+    },
+    "DS": {
+      "actual_cc": 67,
+      "actual_cc_by_source": {
+        "model": 0,
+        "template": 67
+      },
+      "actual_failures": 33,
+      "always_template_cc": 69,
+      "fallback_n": 98,
+      "fallback_reason_counts": {
+        "gate_a_dangling_evidence,gate_b_state_value_invalid": 1,
+        "gate_a_dangling_evidence,gate_b_state_value_invalid,gate_c_number_not_in_ledger,gate_d_conflict_invented": 1,
+        "gate_a_dangling_evidence,gate_b_state_value_invalid,gate_d_conflict_invented": 2,
+        "gate_b_answer_with_unresolved_conflict,gate_c_number_not_in_ledger,gate_d_unresolved_but_answer": 2,
+        "gate_b_answer_with_unresolved_conflict,gate_d_conflict_variable_mismatch": 1,
+        "gate_b_change_direction_invalid": 1,
+        "gate_b_change_direction_invalid,gate_c_number_not_in_ledger": 4,
+        "gate_b_change_direction_invalid,gate_c_number_not_in_ledger,gate_d_unresolved_but_answer": 1,
+        "gate_b_change_direction_invalid,gate_c_structured_value_not_in_ledger": 1,
+        "gate_b_claim_time_range_invalid,gate_c_number_not_in_ledger": 9,
+        "gate_b_non_abstention_without_claims": 1,
+        "gate_b_non_abstention_without_claims,gate_c_number_not_in_ledger": 1,
+        "gate_b_state_missing_field": 1,
+        "gate_b_state_missing_field,gate_c_number_not_in_ledger": 2,
+        "gate_b_stop_without_abstention": 3,
+        "gate_b_stop_without_abstention,gate_c_number_not_in_ledger": 1,
+        "gate_b_support_measure_invalid": 9,
+        "gate_b_support_measure_invalid,gate_c_number_not_in_ledger": 19,
+        "gate_b_support_measure_invalid,gate_c_number_not_in_ledger,gate_d_conflict_missing": 1,
+        "gate_b_support_measure_invalid,gate_c_number_not_in_ledger,gate_d_conflict_values_mismatch": 1,
+        "gate_b_support_measure_invalid,gate_c_structured_value_not_in_ledger,gate_d_conflict_variable_mismatch": 1,
+        "gate_b_support_measure_invalid,gate_c_time_not_in_ledger": 3,
+        "gate_b_support_measure_invalid,gate_c_time_not_in_ledger,gate_d_recency_not_justified": 1,
+        "gate_b_top_level_fields": 4,
+        "gate_b_top_level_fields,gate_c_number_not_in_ledger": 8,
+        "gate_b_top_level_fields,gate_c_time_not_in_ledger": 1,
+        "gate_c_number_not_in_ledger": 17,
+        "hit_output_cap": 1,
+        "none": 2
+      },
+      "hit_cap_n": 1,
+      "mean_empty_queries": 0.99,
+      "mean_invalid_queries": 0.57,
+      "mean_new_rows": 5.49,
+      "mean_queries": 2.68,
+      "mean_required_ge2": 2.42,
+      "mean_required_present": 2.98,
+      "mean_view_n_vars": 4.23,
+      "mean_view_rows": 17.37,
+      "model_source_cc": 0,
+      "model_source_n": 2,
+      "n": 100,
+      "nonfallback_n": 2,
+      "parse_fail_n": 1,
+      "recoverable_failures": 2,
+      "recoverable_fraction_of_failures": 0.06060606060606061,
+      "source_counts": {
+        "model": 2,
+        "template": 98
+      },
+      "template_accuracy_fallback": 0.6836734693877551,
+      "template_accuracy_nonfallback": 1.0,
+      "template_cc_fallback": 67,
+      "template_cc_nonfallback": 2,
+      "template_source_cc": 67,
+      "template_source_n": 98,
+      "triggered_gate_case_counts": {
+        "A": 4,
+        "B": 81,
+        "C": 74,
+        "D": 12,
+        "none": 2
+      }
+    }
+  },
+  "boundary": {
+    "clinical_validation": false,
+    "diagnostic_counterfactual_not_new_arm": true,
+    "frozen_runs_modified": false,
+    "network_used": false,
+    "new_model_calls": 0,
+    "paper_modified": false,
+    "primary_analyses_modified": false,
+    "writeup_contains_phi": false,
+    "writeup_contains_row_level_data": false
+  },
+  "date": "2026-11-13",
+  "source_file": "FALLBACK_REPLAY_20261113_01.json",
+  "source_sha256": "8ae5c86cd2562dc249c2dfec8b0fbbd2ef8c40ea2dba302ae369d0883fe6e98a",
+  "verification": {
+    "case_id_match": 400,
+    "cases_per_arm": {
+      "14B": 100,
+      "32B": 100,
+      "8B": 100,
+      "DS": 100
+    },
+    "evaluator_cc_disagreements": 0,
+    "fallback_cc_match": 204,
+    "fallback_esc_match": 204,
+    "fallback_obj_match": 204,
+    "visible_rows_match": 400
+  }
+}

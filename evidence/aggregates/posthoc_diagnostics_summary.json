@@ -1,0 +1,113 @@
+{
+  "artifact": "CLEAR_EHR_JBI_POSTHOC_DIAGNOSTICS_AGGREGATE",
+  "derived_from_script": "code/frozen_research/analysis/run_posthoc_diagnostics.py",
+  "contains_patient_or_case_ids": false,
+  "scope": "Count-level de-identified extract of deterministic CPU-only post-hoc diagnostics (Table 6 T-fixed row, Figure 4B policy ranking reversal, Table 8 T-fixed/T-full rows, Section 4.3 100% fallback replay and ESC change-failure decomposition).",
+  "replication_t_fixed_posthoc": {
+    "n": 100,
+    "cc": 74,
+    "cc_wilson_95_ci": [
+      0.6463,
+      0.816
+    ],
+    "esc": 58,
+    "esc_wilson_95_ci": [
+      0.4821,
+      0.672
+    ],
+    "latest_state_view_complete": 74,
+    "fallback_template_cc": "74/100",
+    "same_view_compiler_cc": 32
+  },
+  "paired_t_rule_vs_t_fixed": {
+    "formal_cc": {
+      "n": 100,
+      "t_rule": 98,
+      "t_fixed": 81,
+      "diff": 0.17,
+      "newcombe_95_ci": [
+        0.0966,
+        0.256
+      ],
+      "exact_mcnemar_p": 1.53e-05
+    },
+    "formal_esc": {
+      "n": 100,
+      "t_rule": 23,
+      "t_fixed": 52,
+      "diff": -0.29,
+      "newcombe_95_ci": [
+        -0.3961,
+        -0.172
+      ],
+      "exact_mcnemar_p": 4.87e-06
+    },
+    "replication_cc_posthoc": {
+      "n": 100,
+      "t_rule": 100,
+      "t_fixed": 74,
+      "diff": 0.26,
+      "newcombe_95_ci": [
+        0.1755,
+        0.3537
+      ],
+      "exact_mcnemar_p": 2.98e-08
+    },
+    "replication_esc_posthoc": {
+      "n": 100,
+      "t_rule": 32,
+      "t_fixed": 58,
+      "diff": -0.26,
+      "newcombe_95_ci": [
+        -0.376,
+        -0.1315
+      ],
+      "exact_mcnemar_p": 0.000156
+    }
+  },
+  "fallback_template_100pct_replay_on_q_agent_views": {
+    "formal": {
+      "n": 100,
+      "template_cc": 92,
+      "template_esc": 9,
+      "q_compiler_cc": 91,
+      "case_concordance_with_compiler": "99/100"
+    },
+    "replication": {
+      "n": 100,
+      "template_cc": 95,
+      "template_esc": 19,
+      "q_compiler_cc": 95,
+      "case_concordance_with_compiler": "100/100"
+    }
+  },
+  "q_compiler_esc_failure_decomposition": {
+    "formal": {
+      "esc_failures": 91,
+      "cc_prerequisite_failures": 9,
+      "change_fidelity_failing_cases": 73,
+      "wrong_change_variable_instances": 153,
+      "unqueried_early_window_baseline_instances": 153,
+      "endpoint_cap_drop_instances": 0,
+      "spurious_change_instances": 0,
+      "failed_conflict_groups": 31
+    },
+    "replication": {
+      "esc_failures": 81,
+      "cc_prerequisite_failures": 5,
+      "change_fidelity_failing_cases": 75,
+      "wrong_change_variable_instances": 156,
+      "unqueried_early_window_baseline_instances": 156,
+      "endpoint_cap_drop_instances": 0,
+      "spurious_change_instances": 0,
+      "failed_conflict_groups": 25
+    }
+  },
+  "t_full_oracle_compiler_diagnostic": {
+    "n": 100,
+    "stored_t_full_template_cc": 100,
+    "t_full_compiler_cc": 60,
+    "absence_only_compiler_failures": 40
+  },
+  "all_21_machine_checks_passed": true
+}

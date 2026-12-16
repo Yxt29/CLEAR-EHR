@@ -1,0 +1,2 @@
+# CLEAR-EHR benchmark release: no third-party runtime dependencies.
+# Python >= 3.10 is required.  Standard library only.

@@ -1,0 +1,1465 @@
+{
+  "arm_scores": {
+    "Q_agent_thinking": {
+      "counts": {
+        "absence_ok": 84,
+        "change_ok": 15,
+        "conflict_ok": 72,
+        "core_completion": 81,
+        "correct_completion": 81,
+        "coverage_ok": 92,
+        "evidence_sufficient_completion": 7,
+        "gates_abc_clean": 100,
+        "latest_ok": 88,
+        "over_answer": 5,
+        "state_citation_ok": 88,
+        "status_ok": 87,
+        "under_answer": 8
+      },
+      "fallback_applied": 92,
+      "final_gate_clean": 100,
+      "mean_new_rows": 2.34,
+      "mean_queries": 0.96,
+      "mean_visible_rows": 14.22,
+      "n": 100,
+      "primary_ci": {
+        "lower": 0.7222115462093562,
+        "method": "wilson_95",
+        "upper": 0.8748524849023126,
+        "upper_label": "95% CI"
+      },
+      "primary_ci_3dp": "0.722-0.875",
+      "reporter_parse_failures": 0,
+      "source": {
+        "model": 8,
+        "template": 92
+      },
+      "source_correct": {
+        "template": 81
+      },
+      "status": {
+        "answer": 57,
+        "partial_answer": 43
+      },
+      "triggered_gates": {
+        "B+C": 1,
+        "C": 91,
+        "none": 8
+      }
+    },
+    "Q_compiler_thinking": {
+      "counts": {
+        "absence_ok": 94,
+        "change_ok": 15,
+        "conflict_ok": 72,
+        "core_completion": 86,
+        "correct_completion": 86,
+        "coverage_ok": 92,
+        "evidence_sufficient_completion": 7,
+        "gates_abc_clean": 100,
+        "latest_ok": 91,
+        "over_answer": 0,
+        "state_citation_ok": 91,
+        "status_ok": 93,
+        "under_answer": 7
+      },
+      "fallback_applied": 0,
+      "final_gate_clean": 100,
+      "mean_new_rows": 2.34,
+      "mean_queries": 0.96,
+      "mean_visible_rows": 14.22,
+      "n": 100,
+      "primary_ci": {
+        "lower": 0.7786281178903616,
+        "method": "wilson_95",
+        "upper": 0.9147365634006086,
+        "upper_label": "95% CI"
+      },
+      "primary_ci_3dp": "0.779-0.915",
+      "reporter_parse_failures": 0,
+      "source": {
+        "compiler": 100
+      },
+      "source_correct": {
+        "compiler": 86
+      },
+      "status": {
+        "answer": 53,
+        "partial_answer": 47
+      },
+      "triggered_gates": {
+        "none": 100
+      }
+    },
+    "frozen_reference": {
+      "Q_agent": {
+        "absence_ok": 68,
+        "cc": 26,
+        "change_ok": 13,
+        "conflict_ok": 66,
+        "core": 26,
+        "coverage_ok": 94,
+        "esc": 2,
+        "fallback": 29,
+        "gate_clean": 100,
+        "latest_ok": 57,
+        "mean_new_rows": 4.7,
+        "mean_queries": 2.57,
+        "mean_visible_rows": 16.58,
+        "n": 100,
+        "parse_failures": 10,
+        "source": {
+          "model": 71,
+          "template": 29
+        },
+        "source_correct": {
+          "template": 26
+        },
+        "state_citation_ok": 57,
+        "status_ok": 56
+      },
+      "Q_compiler": {
+        "absence_ok": 95,
+        "cc": 91,
+        "change_ok": 20,
+        "conflict_ok": 66,
+        "core": 91,
+        "coverage_ok": 99,
+        "esc": 9,
+        "fallback": 0,
+        "gate_clean": 100,
+        "latest_ok": 96,
+        "mean_new_rows": 4.7,
+        "mean_queries": 2.57,
+        "mean_visible_rows": 16.58,
+        "n": 100,
+        "parse_failures": 0,
+        "source": {
+          "compiler": 100
+        },
+        "source_correct": {
+          "compiler": 91
+        },
+        "state_citation_ok": 96,
+        "status_ok": 99
+      }
+    }
+  },
+  "checks": {
+    "accepted_final_equals_model": true,
+    "accepted_ladder_r0_zero": true,
+    "agent_cc_all_in_complete_views": true,
+    "agent_final_gate_clean_100": true,
+    "all_passed": true,
+    "all_record_hashes_match": true,
+    "backend_hash_matches_manifest": true,
+    "cap_calls_unparseable_13": true,
+    "cap_hits_13_planner_only": true,
+    "case_keys_100": true,
+    "compiler_final_gate_clean_100": true,
+    "compiler_no_model_calls": true,
+    "compiler_zero_regressions_vs_agent": true,
+    "drafts_r0_equals_raw_pass": true,
+    "episode_sum_matches_sentinel": true,
+    "final_evaluation_recompute_200": true,
+    "final_frozen_guard_equal_200": true,
+    "frozen_ladder_accepted_matches_audit": true,
+    "frozen_ladder_drafts_matches_audit": true,
+    "frozen_raw_components_match_stored": true,
+    "frozen_raw_core_0_90": true,
+    "frozen_raw_evaluator_equal": true,
+    "frozen_table8_reproduced": true,
+    "frozen_view_completeness_96": true,
+    "ladder_accepted_r4a_4": true,
+    "ladder_r1_r3_no_gain": true,
+    "ladder_r4b_equals_r4a": true,
+    "manifest_counts_ok": true,
+    "manifest_record_set_matches": true,
+    "manifest_sha_matches_sentinel": true,
+    "manifest_status_ok": true,
+    "model_calls_292": true,
+    "planner_parse_failures_13": true,
+    "qlog_identical_across_arms_100": true,
+    "raw_core_accepted_0": true,
+    "raw_core_components_same_denominator": true,
+    "raw_core_drafts_8": true,
+    "raw_core_rejected_8": true,
+    "raw_evaluator_equal_accepted": true,
+    "raw_evaluator_equal_drafts": true,
+    "raw_evaluator_exceptions_zero": true,
+    "raw_pass_all_final_cc": true,
+    "raw_pass_all_gate_c": true,
+    "raw_pass_all_template": true,
+    "raw_pass_none_esc": true,
+    "reporter_parse_all_100": true,
+    "reporter_parse_ok_100": true,
+    "reporter_thinking_closed_100": true,
+    "run_meta_ok": true,
+    "runner_hash_matches_manifest": true,
+    "sentinel_counts_ok": true,
+    "sentinel_status_ok": true,
+    "source_partition_agent": true,
+    "table8_partition_sums": true,
+    "view_completeness_count": true,
+    "view_incomplete_9": true,
+    "view_zero_query_27": true,
+    "view_zero_query_incomplete_7": true
+  },
+  "episode_generation": {
+    "arm": "Q_agent_thinking",
+    "call_count_distribution": {
+      "2": 27,
+      "3": 54,
+      "4": 19
+    },
+    "cap_calls_parse_ok": 0,
+    "cap_hit_episodes": 13,
+    "cap_hit_strata": {
+      "cap_hit": {
+        "generated_tokens": {
+          "iqr": 798.0,
+          "max": 22884.0,
+          "mean": 19266.692,
+          "median": 19059.0,
+          "min": 17711.0,
+          "n": 13,
+          "q1": 18590.0,
+          "q3": 19388.0,
+          "sd": 1345.642,
+          "sum": 250467.0
+        },
+        "n": 13,
+        "seconds": {
+          "iqr": 54.952,
+          "max": 1184.63,
+          "mean": 957.832,
+          "median": 931.323,
+          "min": 862.192,
+          "n": 13,
+          "q1": 913.366,
+          "q3": 968.318,
+          "sd": 88.35,
+          "sum": 12451.816
+        }
+      },
+      "no_cap": {
+        "generated_tokens": {
+          "iqr": 1672.0,
+          "max": 7483.0,
+          "mean": 4380.161,
+          "median": 4215.0,
+          "min": 2323.0,
+          "n": 87,
+          "q1": 3368.5,
+          "q3": 5040.5,
+          "sd": 1265.726,
+          "sum": 381074.0
+        },
+        "n": 87,
+        "seconds": {
+          "iqr": 87.391,
+          "max": 365.163,
+          "mean": 220.008,
+          "median": 211.227,
+          "min": 119.719,
+          "n": 87,
+          "q1": 168.632,
+          "q3": 256.023,
+          "sd": 62.037,
+          "sum": 19140.737
+        }
+      }
+    },
+    "compiler_arm": {
+      "episode_generation_present": 0,
+      "model_calls": 0,
+      "n": 100,
+      "note": "deterministic same-view compiler; no model generation"
+    },
+    "generated_tokens": {
+      "iqr": 2340.0,
+      "max": 22884.0,
+      "mean": 6315.41,
+      "median": 4464.5,
+      "min": 2323.0,
+      "n": 100,
+      "q1": 3589.75,
+      "q3": 5929.75,
+      "sd": 5189.249,
+      "sum": 631541.0
+    },
+    "n": 100,
+    "n_model_calls": {
+      "iqr": 1.0,
+      "max": 4.0,
+      "mean": 2.92,
+      "median": 3.0,
+      "min": 2.0,
+      "n": 100,
+      "q1": 2.0,
+      "q3": 3.0,
+      "sd": 0.677,
+      "sum": 292.0
+    },
+    "planner_cap_hits": 13,
+    "planner_parse_failures": 13,
+    "planner_thinking_unclosed_calls": 13,
+    "prompt_tokens": {
+      "iqr": 2593.75,
+      "max": 16877.0,
+      "mean": 9288.19,
+      "median": 9143.5,
+      "min": 4335.0,
+      "n": 100,
+      "q1": 7647.5,
+      "q3": 10241.25,
+      "sd": 2299.308,
+      "sum": 928819.0
+    },
+    "reporter_cap_hits": 0,
+    "reporter_parse_ok": 100,
+    "reporter_thinking_unclosed_calls": 0,
+    "seconds": {
+      "iqr": 116.819,
+      "max": 1184.63,
+      "mean": 315.926,
+      "median": 224.368,
+      "min": 119.719,
+      "n": 100,
+      "q1": 178.827,
+      "q3": 295.647,
+      "sd": 257.839,
+      "sum": 31592.553
+    },
+    "sentinel_elapsed_seconds": 31593.9,
+    "sentinel_minus_generation_seconds": 1.347,
+    "total_generated_tokens": 631541,
+    "total_generation_seconds": 31592.553,
+    "total_model_calls": 292,
+    "total_prompt_tokens": 928819
+  },
+  "frozen_descriptive_reference": {
+    "note": "descriptive post-hoc comparison; no p-value and no confirmatory claim",
+    "paired_cc_agent_vs_compiler_phase4": {
+      "agent_only": 0,
+      "both": 81,
+      "neither": 14,
+      "other_only": 5
+    },
+    "paired_cc_compiler_thinking_vs_frozen_compiler": {
+      "agent_only": 5,
+      "both": 81,
+      "neither": 4,
+      "other_only": 10
+    },
+    "paired_cc_thinking_vs_frozen_q_agent": {
+      "agent_only": 58,
+      "both": 23,
+      "neither": 16,
+      "other_only": 3
+    },
+    "paired_esc_thinking_vs_frozen_q_agent": {
+      "agent_only": 6,
+      "both": 1,
+      "neither": 92,
+      "other_only": 1
+    }
+  },
+  "ladder": {
+    "accepted_8": {
+      "arm": null,
+      "cases": null,
+      "components": {
+        "absence_r2_ok": 2,
+        "absence_strict_ok": 2,
+        "citation_r1_all": 4,
+        "coverage_ok": 7,
+        "has_any_absent_required": 6,
+        "has_explicit_absence_declaration": 0,
+        "latest_r1_all": 4,
+        "present_value_floor_all": 4,
+        "status_ok": 2
+      },
+      "defect_distribution": {
+        "0": 0,
+        "1": 2,
+        "2": 4,
+        "3": 2,
+        "4": 0
+      },
+      "defect_marginals": {
+        "absence": 6,
+        "citation": 0,
+        "status": 6,
+        "temporal": 4
+      },
+      "gate_abc_clean_n": 8,
+      "gate_policy": null,
+      "id": "phase4_accepted_8",
+      "label": "Phase 4 / Qwen3-14B thinking / gate-accepted model reports",
+      "ladder": {
+        "R0": {
+          "ci": {
+            "lower": 0.0,
+            "method": "exact_clopper_pearson_upper_zero_events",
+            "upper": 0.36941664755281933,
+            "upper_label": "exact 95% upper"
+          },
+          "ci_95": "0.0%-36.9%",
+          "delta_from_previous": null,
+          "denominator": 8,
+          "n_pass": 0,
+          "proportion": 0.0
+        },
+        "R1": {
+          "ci": {
+            "lower": 0.0,
+            "method": "exact_clopper_pearson_upper_zero_events",
+            "upper": 0.36941664755281933,
+            "upper_label": "exact 95% upper"
+          },
+          "ci_95": "0.0%-36.9%",
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0,
+          "proportion": 0.0
+        },
+        "R2": {
+          "ci": {
+            "lower": 0.0,
+            "method": "exact_clopper_pearson_upper_zero_events",
+            "upper": 0.36941664755281933,
+            "upper_label": "exact 95% upper"
+          },
+          "ci_95": "0.0%-36.9%",
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0,
+          "proportion": 0.0
+        },
+        "R3": {
+          "ci": {
+            "lower": 0.0,
+            "method": "exact_clopper_pearson_upper_zero_events",
+            "upper": 0.36941664755281933,
+            "upper_label": "exact 95% upper"
+          },
+          "ci_95": "0.0%-36.9%",
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0,
+          "proportion": 0.0
+        },
+        "R4a": {
+          "ci": {
+            "lower": 0.21521606221387757,
+            "method": "wilson_95",
+            "upper": 0.7847839377861224,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "21.5%-78.5%",
+          "delta_from_previous": 4,
+          "denominator": 8,
+          "n_pass": 4,
+          "proportion": 0.5
+        },
+        "R4b": {
+          "ci": {
+            "lower": 0.21521606221387757,
+            "method": "wilson_95",
+            "upper": 0.7847839377861224,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "21.5%-78.5%",
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 4,
+          "proportion": 0.5
+        }
+      },
+      "ladder_gate_enforced": {
+        "R0": {
+          "delta_from_previous": null,
+          "denominator": 8,
+          "n_pass": 0
+        },
+        "R1": {
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0
+        },
+        "R2": {
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0
+        },
+        "R3": {
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 0
+        },
+        "R4a": {
+          "delta_from_previous": 4,
+          "denominator": 8,
+          "n_pass": 4
+        },
+        "R4b": {
+          "delta_from_previous": 0,
+          "denominator": 8,
+          "n_pass": 4
+        }
+      },
+      "n": 8,
+      "r4b": {
+        "exclusive_categories": {
+          "omitted_present": 4,
+          "pass": 4
+        },
+        "n_fail": 4,
+        "n_pass": 4,
+        "omitted_var_counts": {
+          "fio2": 1,
+          "pf_ratio": 2,
+          "spo2": 1
+        },
+        "other_var_counts": {},
+        "reports_with_both_stale_and_omitted": 0,
+        "reports_with_omitted_present_variable": 4,
+        "reports_with_other_incorrect_value": 0,
+        "reports_with_stale_visible_value": 0,
+        "reports_with_visible_latest_retrieval_gap": 0,
+        "retrieval_gap_var_counts": {},
+        "stale_var_counts": {}
+      },
+      "selection": "accepted",
+      "source": null
+    },
+    "drafts_100": {
+      "arm": null,
+      "cases": null,
+      "components": {
+        "absence_r2_ok": 60,
+        "absence_strict_ok": 60,
+        "citation_r1_all": 45,
+        "coverage_ok": 82,
+        "has_any_absent_required": 40,
+        "has_explicit_absence_declaration": 0,
+        "latest_r1_all": 45,
+        "present_value_floor_all": 45,
+        "status_ok": 59
+      },
+      "defect_distribution": {
+        "0": 8,
+        "1": 52,
+        "2": 36,
+        "3": 4,
+        "4": 0
+      },
+      "defect_marginals": {
+        "absence": 40,
+        "citation": 0,
+        "status": 41,
+        "temporal": 55
+      },
+      "gate_abc_clean_n": 8,
+      "gate_policy": null,
+      "id": "phase4_drafts_100",
+      "label": "Phase 4 / Qwen3-14B thinking / parsed drafts before gating",
+      "ladder": {
+        "R0": {
+          "ci": {
+            "lower": 0.041093461484380624,
+            "method": "wilson_95",
+            "upper": 0.14998107700948735,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.1%-15.0%",
+          "delta_from_previous": null,
+          "denominator": 100,
+          "n_pass": 8,
+          "proportion": 0.08
+        },
+        "R1": {
+          "ci": {
+            "lower": 0.041093461484380624,
+            "method": "wilson_95",
+            "upper": 0.14998107700948735,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.1%-15.0%",
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 8,
+          "proportion": 0.08
+        },
+        "R2": {
+          "ci": {
+            "lower": 0.041093461484380624,
+            "method": "wilson_95",
+            "upper": 0.14998107700948735,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.1%-15.0%",
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 8,
+          "proportion": 0.08
+        },
+        "R3": {
+          "ci": {
+            "lower": 0.041093461484380624,
+            "method": "wilson_95",
+            "upper": 0.14998107700948735,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.1%-15.0%",
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 8,
+          "proportion": 0.08
+        },
+        "R4a": {
+          "ci": {
+            "lower": 0.3561453797951198,
+            "method": "wilson_95",
+            "upper": 0.5475539700255787,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "35.6%-54.8%",
+          "delta_from_previous": 37,
+          "denominator": 100,
+          "n_pass": 45,
+          "proportion": 0.45
+        },
+        "R4b": {
+          "ci": {
+            "lower": 0.3561453797951198,
+            "method": "wilson_95",
+            "upper": 0.5475539700255787,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "35.6%-54.8%",
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 45,
+          "proportion": 0.45
+        }
+      },
+      "ladder_gate_enforced": {
+        "R0": {
+          "delta_from_previous": null,
+          "denominator": 100,
+          "n_pass": 0
+        },
+        "R1": {
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 0
+        },
+        "R2": {
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 0
+        },
+        "R3": {
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 0
+        },
+        "R4a": {
+          "delta_from_previous": 4,
+          "denominator": 100,
+          "n_pass": 4
+        },
+        "R4b": {
+          "delta_from_previous": 0,
+          "denominator": 100,
+          "n_pass": 4
+        }
+      },
+      "n": 100,
+      "r4b": {
+        "exclusive_categories": {
+          "mixed": 1,
+          "omitted_present": 54,
+          "pass": 45
+        },
+        "n_fail": 55,
+        "n_pass": 45,
+        "omitted_var_counts": {
+          "fio2": 31,
+          "pf_ratio": 47,
+          "spo2": 1
+        },
+        "other_var_counts": {},
+        "reports_with_both_stale_and_omitted": 0,
+        "reports_with_omitted_present_variable": 55,
+        "reports_with_other_incorrect_value": 0,
+        "reports_with_stale_visible_value": 0,
+        "reports_with_visible_latest_retrieval_gap": 1,
+        "retrieval_gap_var_counts": {
+          "fio2": 1
+        },
+        "stale_var_counts": {}
+      },
+      "selection": "drafts",
+      "source": null
+    },
+    "frozen_reference": {
+      "accepted_71": {
+        "arm": null,
+        "cases": null,
+        "components": {
+          "absence_r2_ok": 41,
+          "absence_strict_ok": 41,
+          "citation_r1_all": 29,
+          "coverage_ok": 65,
+          "has_any_absent_required": 30,
+          "has_explicit_absence_declaration": 0,
+          "latest_r1_all": 29,
+          "present_value_floor_all": 30,
+          "status_ok": 27
+        },
+        "defect_distribution": {
+          "0": 0,
+          "1": 26,
+          "2": 45,
+          "3": 0,
+          "4": 0
+        },
+        "defect_marginals": {
+          "absence": 30,
+          "citation": 0,
+          "status": 44,
+          "temporal": 42
+        },
+        "gate_abc_clean_n": 71,
+        "gate_policy": null,
+        "id": "frozen_formal_accepted_71",
+        "label": "Frozen Formal / Qwen3-14B / gate-accepted",
+        "ladder": {
+          "R0": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.05062940795440374,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-5.1%",
+            "delta_from_previous": null,
+            "denominator": 71,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R1": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.05062940795440374,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-5.1%",
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R2": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.05062940795440374,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-5.1%",
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R3": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.05062940795440374,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-5.1%",
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R4a": {
+            "ci": {
+              "lower": 0.31453012070149655,
+              "method": "wilson_95",
+              "upper": 0.5384925197797118,
+              "upper_label": "95% CI"
+            },
+            "ci_95": "31.5%-53.8%",
+            "delta_from_previous": 30,
+            "denominator": 71,
+            "n_pass": 30,
+            "proportion": 0.4225352112676056
+          },
+          "R4b": {
+            "ci": {
+              "lower": 0.31453012070149655,
+              "method": "wilson_95",
+              "upper": 0.5384925197797118,
+              "upper_label": "95% CI"
+            },
+            "ci_95": "31.5%-53.8%",
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 30,
+            "proportion": 0.4225352112676056
+          }
+        },
+        "ladder_gate_enforced": {
+          "R0": {
+            "delta_from_previous": null,
+            "denominator": 71,
+            "n_pass": 0
+          },
+          "R1": {
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0
+          },
+          "R2": {
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0
+          },
+          "R3": {
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 0
+          },
+          "R4a": {
+            "delta_from_previous": 30,
+            "denominator": 71,
+            "n_pass": 30
+          },
+          "R4b": {
+            "delta_from_previous": 0,
+            "denominator": 71,
+            "n_pass": 30
+          }
+        },
+        "n": 71,
+        "r4b": {
+          "exclusive_categories": {
+            "mixed": 6,
+            "omitted_present": 35,
+            "pass": 30
+          },
+          "n_fail": 41,
+          "n_pass": 30,
+          "omitted_var_counts": {
+            "fio2": 28,
+            "pf_ratio": 38
+          },
+          "other_var_counts": {},
+          "reports_with_both_stale_and_omitted": 6,
+          "reports_with_omitted_present_variable": 41,
+          "reports_with_other_incorrect_value": 0,
+          "reports_with_stale_visible_value": 6,
+          "reports_with_visible_latest_retrieval_gap": 0,
+          "retrieval_gap_var_counts": {},
+          "stale_var_counts": {
+            "fio2": 1,
+            "resp_rate": 2,
+            "spo2": 4
+          }
+        },
+        "selection": "accepted",
+        "source": null
+      },
+      "drafts_90": {
+        "arm": null,
+        "cases": null,
+        "components": {
+          "absence_r2_ok": 54,
+          "absence_strict_ok": 54,
+          "citation_r1_all": 35,
+          "coverage_ok": 82,
+          "has_any_absent_required": 36,
+          "has_explicit_absence_declaration": 0,
+          "latest_r1_all": 35,
+          "present_value_floor_all": 36,
+          "status_ok": 33
+        },
+        "defect_distribution": {
+          "0": 0,
+          "1": 32,
+          "2": 58,
+          "3": 0,
+          "4": 0
+        },
+        "defect_marginals": {
+          "absence": 36,
+          "citation": 0,
+          "status": 57,
+          "temporal": 55
+        },
+        "gate_abc_clean_n": 71,
+        "gate_policy": null,
+        "id": "frozen_formal_drafts_90",
+        "label": "Frozen Formal / Qwen3-14B / parsed drafts",
+        "ladder": {
+          "R0": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.04015891961577467,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-4.0%",
+            "delta_from_previous": null,
+            "denominator": 90,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R1": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.04015891961577467,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-4.0%",
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R2": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.04015891961577467,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-4.0%",
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R3": {
+            "ci": {
+              "lower": 0.0,
+              "method": "exact_clopper_pearson_upper_zero_events",
+              "upper": 0.04015891961577467,
+              "upper_label": "exact 95% upper"
+            },
+            "ci_95": "0.0%-4.0%",
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0,
+            "proportion": 0.0
+          },
+          "R4a": {
+            "ci": {
+              "lower": 0.3048901987533748,
+              "method": "wilson_95",
+              "upper": 0.5032969263594906,
+              "upper_label": "95% CI"
+            },
+            "ci_95": "30.5%-50.3%",
+            "delta_from_previous": 36,
+            "denominator": 90,
+            "n_pass": 36,
+            "proportion": 0.4
+          },
+          "R4b": {
+            "ci": {
+              "lower": 0.3048901987533748,
+              "method": "wilson_95",
+              "upper": 0.5032969263594906,
+              "upper_label": "95% CI"
+            },
+            "ci_95": "30.5%-50.3%",
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 36,
+            "proportion": 0.4
+          }
+        },
+        "ladder_gate_enforced": {
+          "R0": {
+            "delta_from_previous": null,
+            "denominator": 90,
+            "n_pass": 0
+          },
+          "R1": {
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0
+          },
+          "R2": {
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0
+          },
+          "R3": {
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 0
+          },
+          "R4a": {
+            "delta_from_previous": 30,
+            "denominator": 90,
+            "n_pass": 30
+          },
+          "R4b": {
+            "delta_from_previous": 0,
+            "denominator": 90,
+            "n_pass": 30
+          }
+        },
+        "n": 90,
+        "r4b": {
+          "exclusive_categories": {
+            "mixed": 9,
+            "omitted_present": 45,
+            "pass": 36
+          },
+          "n_fail": 54,
+          "n_pass": 36,
+          "omitted_var_counts": {
+            "fio2": 38,
+            "pf_ratio": 47
+          },
+          "other_var_counts": {},
+          "reports_with_both_stale_and_omitted": 8,
+          "reports_with_omitted_present_variable": 54,
+          "reports_with_other_incorrect_value": 0,
+          "reports_with_stale_visible_value": 8,
+          "reports_with_visible_latest_retrieval_gap": 1,
+          "retrieval_gap_var_counts": {
+            "spo2": 1
+          },
+          "stale_var_counts": {
+            "fio2": 1,
+            "resp_rate": 4,
+            "spo2": 5
+          }
+        },
+        "selection": "drafts",
+        "source": null
+      }
+    },
+    "gate_rejected_92": {
+      "arm": null,
+      "cases": null,
+      "components": {
+        "absence_r2_ok": 58,
+        "absence_strict_ok": 58,
+        "citation_r1_all": 41,
+        "coverage_ok": 75,
+        "has_any_absent_required": 34,
+        "has_explicit_absence_declaration": 0,
+        "latest_r1_all": 41,
+        "present_value_floor_all": 41,
+        "status_ok": 57
+      },
+      "defect_distribution": {
+        "0": 8,
+        "1": 50,
+        "2": 32,
+        "3": 2,
+        "4": 0
+      },
+      "defect_marginals": {
+        "absence": 34,
+        "citation": 0,
+        "status": 35,
+        "temporal": 51
+      },
+      "gate_abc_clean_n": 0,
+      "gate_policy": null,
+      "id": "phase4_gate_rejected_92",
+      "label": "Phase 4 / Qwen3-14B thinking / gate-rejected parsed drafts",
+      "ladder": {
+        "R0": {
+          "ci": {
+            "lower": 0.044721188963793644,
+            "method": "wilson_95",
+            "upper": 0.16230256740258947,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.5%-16.2%",
+          "delta_from_previous": null,
+          "denominator": 92,
+          "n_pass": 8,
+          "proportion": 0.08695652173913043
+        },
+        "R1": {
+          "ci": {
+            "lower": 0.044721188963793644,
+            "method": "wilson_95",
+            "upper": 0.16230256740258947,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.5%-16.2%",
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 8,
+          "proportion": 0.08695652173913043
+        },
+        "R2": {
+          "ci": {
+            "lower": 0.044721188963793644,
+            "method": "wilson_95",
+            "upper": 0.16230256740258947,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.5%-16.2%",
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 8,
+          "proportion": 0.08695652173913043
+        },
+        "R3": {
+          "ci": {
+            "lower": 0.044721188963793644,
+            "method": "wilson_95",
+            "upper": 0.16230256740258947,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "4.5%-16.2%",
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 8,
+          "proportion": 0.08695652173913043
+        },
+        "R4a": {
+          "ci": {
+            "lower": 0.34829808027402587,
+            "method": "wilson_95",
+            "upper": 0.5473629403004981,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "34.8%-54.7%",
+          "delta_from_previous": 33,
+          "denominator": 92,
+          "n_pass": 41,
+          "proportion": 0.44565217391304346
+        },
+        "R4b": {
+          "ci": {
+            "lower": 0.34829808027402587,
+            "method": "wilson_95",
+            "upper": 0.5473629403004981,
+            "upper_label": "95% CI"
+          },
+          "ci_95": "34.8%-54.7%",
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 41,
+          "proportion": 0.44565217391304346
+        }
+      },
+      "ladder_gate_enforced": {
+        "R0": {
+          "delta_from_previous": null,
+          "denominator": 92,
+          "n_pass": 0
+        },
+        "R1": {
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 0
+        },
+        "R2": {
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 0
+        },
+        "R3": {
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 0
+        },
+        "R4a": {
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 0
+        },
+        "R4b": {
+          "delta_from_previous": 0,
+          "denominator": 92,
+          "n_pass": 0
+        }
+      },
+      "n": 92,
+      "r4b": {
+        "exclusive_categories": {
+          "mixed": 1,
+          "omitted_present": 50,
+          "pass": 41
+        },
+        "n_fail": 51,
+        "n_pass": 41,
+        "omitted_var_counts": {
+          "fio2": 30,
+          "pf_ratio": 45
+        },
+        "other_var_counts": {},
+        "reports_with_both_stale_and_omitted": 0,
+        "reports_with_omitted_present_variable": 51,
+        "reports_with_other_incorrect_value": 0,
+        "reports_with_stale_visible_value": 0,
+        "reports_with_visible_latest_retrieval_gap": 1,
+        "retrieval_gap_var_counts": {
+          "fio2": 1
+        },
+        "stale_var_counts": {}
+      },
+      "selection": "drafts",
+      "source": null
+    },
+    "levels": {
+      "R0": "frozen strict correct_completion",
+      "R1": "R0 plus numeric/timestamp/tied-ID tolerance",
+      "R2": "R1 plus explicit absence declarations (query-log licensing dropped)",
+      "R3": "R2 plus citation-ID waiver",
+      "R4a": "bare present-variable latest-value floor; no fabricated absent numeric state",
+      "R4b": "present-only floor; absent-variable condition dropped"
+    }
+  },
+  "latest_state_view_complete": {
+    "ci_95": "83.8%-95.2%",
+    "denominator": 100,
+    "frozen_formal_q_agent_reference": {
+      "ci_95": "90.2%-98.4%",
+      "denominator": 100,
+      "n_complete": 96
+    },
+    "n_complete": 91,
+    "table8_partition": {
+      "agent_only_correct": 0,
+      "agent_primary_correct": 81,
+      "both_correct": 81,
+      "compiler_complete_and_primary_correct": 86,
+      "compiler_complete_and_primary_fail": 5,
+      "compiler_correct_on_complete_and_fail": 5,
+      "compiler_only_correct": 5,
+      "compiler_primary_correct": 86,
+      "complete": 91,
+      "complete_and_primary_correct": 81,
+      "complete_and_primary_fail": 10,
+      "frozen_reference": {
+        "agent_primary_correct": 26,
+        "compiler_complete_and_primary_fail": 5,
+        "compiler_correct_on_complete_and_fail": 65,
+        "compiler_primary_correct": 91,
+        "complete": 96,
+        "complete_and_primary_correct": 26,
+        "complete_and_primary_fail": 70
+      },
+      "neither_correct": 14
+    },
+    "zero_query_episodes": 27,
+    "zero_query_incomplete": 7
+  },
+  "meta": {
+    "cases": 100,
+    "cohort": "query_formal_v1_20261105_02",
+    "confirmatory": false,
+    "created_utc": "2026-12-11T15:35:54+00:00",
+    "definition_sources": {
+      "episode_generation": "per-case sum over planner calls plus the reporter call of generated_tokens_total and generation_seconds_total from the stored episode_generation block",
+      "ladder": "R0 frozen strict CC; R1 numeric/timestamp/tied-ID tolerance; R2 explicit absence declarations; R3 citation-ID waiver; R4a bare present-variable latest-value floor with no fabricated absent numeric state; R4b present-only floor",
+      "latest_state_view_complete": "all required variables present in the oracle eligible ledger are visible in the replayed final view, and the oracle latest row (time, evidence_id ordering) for each available variable is visible",
+      "raw_core": "frozen evaluator with gate_results=None on the stored model_obj; status + coverage + latest + state citation + absence; conflict/change remain in ESC"
+    },
+    "evaluator_version": "evaluate_query_20261109_01_exception_guard",
+    "exploratory": true,
+    "frozen_evaluator": "evaluate_query_20261105_02",
+    "label": "post-hoc diagnostic",
+    "max_new_tokens": 16384,
+    "model_id": "Qwen/Qwen3-14B-AWQ",
+    "no_model_calls": true,
+    "records": 200,
+    "run_dir": "/root/resp_evidence_agent_20261103_01/outputs/jbi_posthoc/qwen3_14b_thinking_formal/run_20261211_01",
+    "run_id": "run_20261211_01",
+    "thinking_mode": true,
+    "version": "PHASE4_SCORE_SUMMARY_20261211_01"
+  },
+  "raw_core": {
+    "cross_tab": {
+      "accepted": {
+        "n": 8,
+        "raw_fail": 8,
+        "raw_pass": 0
+      },
+      "gate_rejected": {
+        "n": 92,
+        "raw_fail": 84,
+        "raw_pass": 8
+      },
+      "total": {
+        "n": 100,
+        "raw_fail": 92,
+        "raw_pass": 8
+      }
+    },
+    "evaluator_alignment": {
+      "frozen_baseline_reproduced": {
+        "components": {
+          "absence_ok": 54,
+          "change_ok": 9,
+          "conflict_ok": 58,
+          "correct_completion": 0,
+          "coverage_ok": 82,
+          "latest_ok": 35,
+          "state_citation_ok": 35,
+          "status_ok": 33
+        },
+        "raw_core": "0/90"
+      },
+      "frozen_formal_q_agent_drafts": {
+        "exceptions": 0,
+        "identical": 90,
+        "n": 90
+      },
+      "phase4_drafts": {
+        "exceptions": 0,
+        "identical": 100,
+        "n": 100
+      },
+      "phase4_final_objects": {
+        "exceptions": 0,
+        "identical": 200,
+        "n": 200
+      },
+      "wrapper_delegates_to_frozen_function": true
+    },
+    "frozen_formal_q_agent_reference": {
+      "components": {
+        "absence_ok": 54,
+        "change_ok": 9,
+        "conflict_ok": 58,
+        "correct_completion": 0,
+        "coverage_ok": 82,
+        "latest_ok": 35,
+        "state_citation_ok": 35,
+        "status_ok": 33
+      },
+      "evaluation_exceptions": 0,
+      "frozen_guard_diffs": 0,
+      "n": 90,
+      "pass": 0
+    },
+    "frozen_stored_baseline": {
+      "created_utc": "2026-11-12T01:30:32Z",
+      "raw_component_passes": {
+        "absence_ok": 54,
+        "change_ok": 9,
+        "conflict_ok": 58,
+        "coverage_ok": 82,
+        "latest_ok": 35,
+        "state_citation_ok": 35,
+        "status_ok": 33
+      },
+      "raw_core": {
+        "ci95_exact": [
+          0.0,
+          0.040158919615774634
+        ],
+        "n": 90,
+        "rate": 0.0,
+        "x": 0
+      }
+    },
+    "gate_accepted_model_reports": {
+      "components": {
+        "absence_ok": 2,
+        "change_ok": 2,
+        "conflict_ok": 4,
+        "correct_completion": 0,
+        "coverage_ok": 7,
+        "latest_ok": 4,
+        "state_citation_ok": 4,
+        "status_ok": 2
+      },
+      "evaluation_exceptions": 0,
+      "frozen_guard_diffs": 0,
+      "n": 8,
+      "pass": 0
+    },
+    "gate_rejected_parsed_drafts": {
+      "components": {
+        "absence_ok": 58,
+        "change_ok": 4,
+        "conflict_ok": 68,
+        "correct_completion": 8,
+        "coverage_ok": 75,
+        "latest_ok": 41,
+        "state_citation_ok": 41,
+        "status_ok": 57
+      },
+      "evaluation_exceptions": 0,
+      "frozen_guard_diffs": 0,
+      "n": 92,
+      "pass": 8
+    },
+    "parsed_drafts": {
+      "components": {
+        "absence_ok": 60,
+        "change_ok": 6,
+        "conflict_ok": 72,
+        "correct_completion": 8,
+        "coverage_ok": 82,
+        "latest_ok": 45,
+        "state_citation_ok": 45,
+        "status_ok": 59
+      },
+      "evaluation_exceptions": 0,
+      "frozen_guard_diffs": 0,
+      "n": 100,
+      "pass": 8
+    }
+  },
+  "run_integrity": {
+    "arms": {
+      "Q_agent_thinking": 100,
+      "Q_compiler_thinking": 100
+    },
+    "elapsed_seconds": 31593.9,
+    "finished_utc": "2026-12-11T14:44:36.317613+00:00",
+    "manifest_sha256": "e920cb5c4d4bfe3a6ff3d2f68a3e09a836a83641ddc2ed74efeb136e09e8f36b",
+    "manifest_status": "ok",
+    "model_calls": 292,
+    "qlog_identical_across_arms": 100,
+    "recompute": {
+      "final_evaluations_recomputed": 200,
+      "final_frozen_guard_diffs": [],
+      "final_recompute_mismatches": []
+    },
+    "record_hash_mismatches": [],
+    "records_tree_sha256": "0a36048722d9cfd87deae16ea15b9402f7552d18cf40adb8cad9dd090e246969",
+    "records_verified": 200,
+    "sentinel": {
+      "cases": "100",
+      "compiler_only_on_resume": "0",
+      "confirmatory": "false",
+      "elapsed_seconds": "31593.9",
+      "manifest_sha256": "e920cb5c4d4bfe3a6ff3d2f68a3e09a836a83641ddc2ed74efeb136e09e8f36b",
+      "mode": "full",
+      "model_calls": "292",
+      "posthoc_diagnostic": "true",
+      "records": "200",
+      "run_id": "run_20261211_01",
+      "skipped_on_resume": "0",
+      "status": "ok"
+    }
+  },
+  "source_file": "PHASE4_SCORE_SUMMARY.json",
+  "source_sha256": "1d9d6f5de2930addc1aca10fa61396d5e2331cb9e9e4d0817254683f976e1286"
+}
